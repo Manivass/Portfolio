@@ -1,0 +1,309 @@
+<!doctype html>
+<html class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Vass.com</title>
+    <script src="script.js"></script>
+  </head>
+  <body class="main bg-gray-100 scroll-smooth w-screen">
+    <div class="fixed top-0 right-0 w-11/12 inset-x-0 -z-50 translate-y-[-80%] md:translate-y-[-85%]">
+        <img src="images/Color-Download-PNG-Image.png" class="w-full">
+    </div>
+    <nav id="navbar" class="w-full fixed px-5 lg:px-8 xl:px-[8%] py-4  flex items-center  justify-between z-50 fixed top-0 left-0 w-full z-50 transition-transform duration-300">
+        <img src="images/vasslogo.jpg" class="w-28  cursor-pointer mr-14 mb-1  translate-y-2 ">
+        <ul class="hidden md:flex items-center gap-6 lg:gap-8 rounded-full  shadow-sm px-12 py-3">
+            <li class="cursor-pointer"><a href="#home">Home</a></li>
+            <li class="cursor-pointer" ><a href="#about">About Me</a></li>
+            <li class="cursor-pointer"><a href="#service">Service</a></li>
+            <li class="cursor-pointer" ><a href="#work">My Work</a></li>
+            <li class="cursor-pointer"><a  href="#contact">Contact Me</a></li>
+        </ul>
+        <div class="flex gap-2">
+        <button class="Moon cursor-pointer"><img src="images/moon_icon.png" class="w-6 md:w-7 items-center mt-1 md:mt-2"></button>
+        <button class="cursor-pointer"><img src="images/menu-black.png" class="block ml-3 w-6 md:hidden" onclick="openMenu()"></button>
+        <a class="hidden md:flex gap-2 items-centre lg:gap-6 text-xl font-semibold px-4 py-2 border border-gray-500 rounded-full ml-4 cursor-pointer " href="#contact">Contact<img src="images/phone img.jpeg " class="w-6.5 rounded-full"></a></div>
+    
+
+    <!-- Mobile Menu -->
+        <ul id="Sidemenu" class=" flex flex-col md:hidden py-20 px-10 fixed top-0 -right-64 bottom-0 w-64 h-screen bg-rose-200 transition duration-500 scroll-mt-20 ">
+            <div>
+                <img src="images/close-black.png" class="w-4 absolute right-6 top-6 cursor-pointer" onclick="closeMenu()">
+            </div>
+            <li class="cursor-pointer p-2 font-serif" onclick="closeMenu()"><a href="#home" >Home</a></li>
+            <li class="cursor-pointer p-2 font-serif" onclick="closeMenu()"><a href="#about">About Me</a></li>
+            <li class="cursor-pointer p-2 font-serif" onclick="closeMenu()"><a href="#service">Service</a></li>
+            <li class="cursor-pointer p-2 font-serif" onclick="closeMenu()"><a href="#work">My Work</a></li>
+            <li class="cursor-pointer p-2 font-serif" onclick="closeMenu()"><a href="#contact" >Contact Me</a></li>
+        </ul>
+    </nav>
+    
+    <!-- Home -->
+    <div id="home" class="w-9/12 -black max-w-3xl  text-center mx-auto pt-30 mb-4 flex  flex-col items-center justify-center gap-4">
+      <img src="images/Vass.jpg" class="w-32 rounded-full">
+      <h3 class="flex flex-row gap-2 text-xl md:text-2xl font-semibold">Hi! I am Manivass <img src="images/hand-icon.png" class="w-6 "></h3>
+      <p class="hidden md:block mt-3 text-3xl sm:text-4xl lg:text-[45px]">Studying BE.Computer Science and Engineering in Bannari Amman Institute of Technology </p>
+      <p class="block md:hidden mt-3 text-3xl sm:text-4xl lg:text-[45px]">Studying BE.CSE in BITsathy</p>
+      <p class=" block md:hidden mt-2 text-lg">I’m Manivass, learning to become a Frontend Developer. I enjoy creating clean and responsive websites.</p>
+      <p class=" hidden md:block mt-2 text-lg">I’m Manivass, an aspiring Frontend Developer with a passion for designing clean, responsive, and user-friendly websites. I’m continuously learning modern web technologies to build better digital experiences.</p>
+    </div>
+
+      
+    <div class="block md:hidden flex-col sm:flex-row justify-center gap-4 mt-4">
+      <a href="#contact" class=" w-1/2 px-10 py-3 border rounded-full bg-gradient-to-r from-red-500 to-pink-400 text-white flex items-center gap-2 mx-auto mb-5">Contatct <img src="images/right-arrow-white.png" class="w-6"></a>
+      <button class="px-10 py-3 border rounded-full  text-black bg-opacity-500 shadow-lg flex items-center gap-2 mx-auto">My Resume <img src="images/download-icon.png" class="w-3"></button>
+    </div> 
+    <div class="hidden md:block">
+    <div class=" flex flex-col sm:flex-row justify-center gap-4 mt-4">
+      <a href="#contact" class="px-10 py-3 border rounded-full bg-gradient-to-r from-red-500 to-pink-400 text-white flex items-center gap-2">Contatct <img src="images/right-arrow-white.png" class="w-6"></a>
+      <button class="px-10 py-3 border rounded-full  text-black bg-opacity-500 shadow-lg flex items-center gap-2 ">My Resume <img src="images/download-icon.png" class="w-3"></button>
+    </div>
+    </div>
+
+    <!-- About -->
+     <div >
+    <div  class="mt-24 ">
+      <div  class="mt-25 text-center">
+        <p class="mb-2 text-lg">About Me</p>
+        <h3 class="text-4xl">Introduction</h3>
+      </div>
+      <div class=" mt-5 grid  grid-cols-1 md:grid-cols-2 w-3/4 justify-around   mb-6 ">
+        <div class="hidden md:block w-full   p-5  ">
+          <div class="flex flex-col">
+            <img src="images/vass2.jpg" class="w-64 relative  ml-40 rounded-3xl mt-3">
+            <div class="Rotate w-1/10  bg-white  aspect-square rounded-full absolute left-87  mt-70 "><img src="images/circular-text.png" class="w-full"><img src="images/dev-icon.png" class="w-1/4 absolute  -translate-y-22 translate-x-13 "></div>
+          </div>
+        </div>
+        <div class="block md:hidden w-full   p-5  ">
+          <div class="flex flex-col">
+          <img src="images/Vass.jpg" class="w-64 relative  ml-14 rounded-3xl mt-3">
+          <div class="Rotate w-2/6  bg-white  aspect-square rounded-full absolute left-54 mt-40"><img src="images/circular-text.png" class="w-full"><img src="images/dev-icon.png" class="w-1/4 absolute  -translate-y-18 translate-x-11 "></div>
+          </div>
+        </div> 
+        <p class="block md:hidden  ml-16 w-full  mt-2 text-md font-semibold mt-9 mb-5">I'm Manivass, an aspiring Frontend Developer with a passion for designing clean, responsive, and user-friendly websites. I’m continuously learning modern web technologies to build better digital experiences.</p>
+        <div class="mt-4 ">
+          <p class="hidden md:block  mt-2 text-md font-semibold mt-6 mb-5">I'm Manivass, an aspiring Frontend Developer with a passion for designing clean, responsive, and user-friendly websites. I’m continuously learning modern web technologies to build better digital experiences.</p>
+          
+          <div class="mt-1 grid grid-cols-1 md:grid-cols-3 gap-2  h-1/3 mt-4 ">
+            <div class="p-3 border border-black  rounded-lg hover:bg-pink-400 hover:-translate-y-1 hover:duration-500 hover:shadow-4xl  cursor-pointer h-36 md:h-43 ml-14 md:ml-0 w-full md:w-43 hover:shadow-[4px_4px_0_#000]">
+              <img src="images/code-icon.png" class="w-6 mb-2 mt-2">
+              <p class="font-semibold mb-1 mt-2">Languages</p>
+              <p class="text-sm mt-2 ">HTML,CSS,JavaScript</p>
+              <p class="text-sm mt-2">React JS,Next JS</p>
+            </div>
+            <div class="p-3 border border-black p-5 rounded-lg hover:bg-pink-400 hover:-translate-y-1 hover:duration-500 hover:shadow-4xl cursor-pointer h-36 md:h-43 ml-14 md:ml-0 w-full md:w-43 hover:shadow-[4px_4px_0_#000]">
+              <img src="images/edu-icon.png" class="w-6 mb-2 mt-2">
+              <p class="font-semibold mb-1 mt-2">Eduction</p>
+              <p class="text-sm mt-2 pr-6">BE.Computer Science </p>
+            </div>
+            <div class="p-3 border border-black  rounded-lg hover:bg-pink-400 hover:-translate-y-1 hover:duration-500 hover:shadow-4xl cursor-pointer h-36 md:h-43 ml-14 md:ml-0 w-full md:w-43 hover:shadow-[4px_4px_0_#000]">
+              <img src="images/project-icon.png" class="w-6 mb-2 mt-2">
+              <p class="font-semibold mb-1 mt-2">Project</p>
+              <p class="text-sm mt-2 pr-6">Build More Than 5 Project</p>
+            </div>
+          </div>
+         <div class="hidden md:block mt-12">
+         <div class=" text-2xl font-bold">Tools I Use</div>
+        <div  class="mt-3 flex flex-row gap-3">
+          <a class="border border-black px-3 py-3 rounded-lg  hover:-translate-y-1 duration-500 shadow-lg  cursor-pointer"><img src="images/vscode.png" class="w-5"></a>
+          <a class="border border-black px-3 py-3 rounded-lg hover:-translate-y-1 duration-500 shadow-lg cursor-pointer"><img src="images/firebase.png" class="w-5"></a>
+          <a class="border border-black px-3 py-3 rounded-lg hover:-translate-y-1 duration-500 shadow-lg cursor-pointer"><img src="images/figma.png" class="w-5"></a>
+          <a class="border border-black px-3 py-3 rounded-lg hover:-translate-y-1 duration-500 shadow-lg cursor-pointer"><img src="images/mongodb.png" class="w-5"></a>
+          <a class="border border-black px-3 py-3 rounded-lg hover:-translate-y-1 duration-500 shadow-lg cursor-pointer"><img src="images/git.png" class="w-5"></a>
+        </div>
+        </div>
+      </div>
+      <div class="block md:hidden  mt-12">
+         <div class="ml-7 underline text-2xl font-bold">Tools I Use</div>
+        <div  class="mt-3 flex flex-row gap-3 justify-between ml-14 w-full ">
+          <a class="border border-black px-3 py-3 rounded-lg  hover:-translate-y-1 duration-500 shadow-lg  cursor-pointer "><img src="images/vscode.png" class="w-7"></a>
+          <a class="border border-black px-3 py-3 rounded-lg hover:-translate-y-1 duration-500 shadow-lg cursor-pointer"><img src="images/firebase.png" class="w-7"></a>
+          <a class="border border-black px-3 py-3 rounded-lg hover:-translate-y-1 duration-500 shadow-lg cursor-pointer"><img src="images/figma.png" class="w-7"></a>
+          
+        </div>
+        <div class="mt-4 flex flex-row gap-2 justify-between w-2/3 ml-25  ">
+          <a class="border border-black px-3 py-3 rounded-lg hover:-translate-y-1 duration-500 shadow-lg cursor-pointer"><img src="images/mongodb.png" class="w-7"></a>
+          <a class="border border-black px-3 py-3 rounded-lg hover:-translate-y-1 duration-500 shadow-lg cursor-pointer"><img src="images/git.png" class="w-7"></a>
+        </div>
+    </div>
+    </div>
+
+    <!-- Service -->
+<div class="mt-24 mb-24">
+  <div class="w-screen flex justify-center ">
+    <div  class="text-center">
+      <p id="service" class="mb-0 text-lg">What I offer</p>
+      <h3 class="text-4xl font-bold">My Service</h3>
+      <p class="  mt-4 md:mt-2 text-md  mb-5 text-start md:text-center w-2/3 mx-auto">I'm Manivass, an aspiring Frontend Developer with a passion for designing clean, responsive, and user-friendly websites. I’m continuously learning modern web technologies to build better digital experiences.</p>
+    </div>
+  </div>
+  <div class="w-screen mt-5">
+    <div class="w-3/4 grid grid-cols-1  md:grid-cols-4 gap-6 mx-auto ">
+      <div class="p-6 cursor-pointer border py-10 border-gray-400 hover:bg-green-400 hover:-translate-y-1 hover:duration-500 hover:shadow-2xl hover:shadow-black rounded-xl hover:shadow-[4px_4px_0_#000]">
+        <img src="images/web-icon.png" class="w-8">
+        <p class="text-lg font-semibold mt-2">Web Design</p>
+        <P class="mt-2 text-sm font-sans-serif font-semilight">Web development is the process of programming,building</P>
+        <p class="flex gap-1 font-light text-sm mt-3 hover:underline ">Readmore <img src="images/right-arrow.png" class="h-2 mt-2"></p>
+      </div>
+      <div class="p-6 cursor-pointer border py-10 border-gray-400 hover:bg-green-400 hover:-translate-y-1 hover:duration-500 hover:shadow-2xl hover:shadow-black rounded-xl hover:shadow-[4px_4px_0_#000]">
+        <img src="images/graphics-icon.png" class="w-8">
+        <p class="text-lg font-semibold mt-2">Graphics Design</p>
+        <P class="mt-2 text-sm font-sans-serif font-semilight">Web development is the process of programming,building</P>
+        <p class="flex gap-1 font-light text-sm mt-3 hover:underline ">Readmore <img src="images/right-arrow.png" class="h-2 mt-2"></p>
+      </div>
+      <div class="p-6 cursor-pointer border py-10 border-gray-400 hover:bg-green-400 hover:-translate-y-1 hover:duration-500 hover:shadow-2xl hover:shadow-black rounded-xl hover:shadow-[4px_4px_0_#000]">
+        <img src="images/ui-icon.png" class="w-8">
+        <p class="text-lg font-semibold mt-2">UI/UX Design</p>
+        <P class="mt-2 text-sm font-sans-serif font-semilight">Web development is the process of programming,building</P>
+        <p class="flex gap-1 font-light text-sm mt-3 hover:underline ">Readmore <img src="images/right-arrow.png" class="h-2 mt-2"></p>
+      </div>
+      <div class="p-6 cursor-pointer border py-10 border-gray-400 hover:bg-green-400 hover:-translate-y-1 hover:duration-500 hover:shadow-2xl hover:shadow-black rounded-xl hover:shadow-[4px_4px_0_#000]">
+        <img src="images/mobile-icon.png" class="w-8">
+        <p class="text-lg font-semibold mt-2">Mobile app</p>
+        <P class="mt-2 text-sm font-sans-serif font-semilight">Web development is the process of programming,building</P>
+        <p class="flex gap-1 font-light text-sm mt-3 hover:underline ">Readmore <img src="images/right-arrow.png" class="h-2 mt-2"></p>
+      </div>
+    </div>
+  </div>
+</div> 
+<br>
+<!-- My Portfolio -->
+ <div class="w-screen "id="work" >
+<div  class="flex flex-col gap-2  items-center">
+  <p   class="text-md">My Portfolio</p>
+  <h2 class="text-3xl font-bold">My Latest Work</h2>
+  <p class="text-md w-2/3  md:w-1/2 text-start md:text-center mt-3">Welcome to my web development portfolio! Explore a collection of project showcasing my expertise in front-end development</p>
+</div>
+  <div class="w-3/4 grid grid-cols-1 md:grid-cols-4 my-10 gap-5 mx-auto  ">
+    <div class=" w-12/13 aspect-square bg-[url('./images/work-1.png')] bg-no-repeat bg-cover bg-center rounded-lg relative cursor-pointer group">
+      <div class="w-3/4 bg-gray-200  absolute rounded-md bottom-5  -translate-x-1/2 left-1/2 py-3 px-5 flex items-center justify-between duration-500 group-hover:bottom-7">
+        <div class="">
+          <h2 class="font-semibold text-xs md:text-sm">Frontend project</h2>
+          <p class="text-xs md:text-sm text-gray-700">Web Design</p>
+        </div>
+        <div class="p-2 aspect-square border border-black rounded-full ml-2 shadow-2xl shadow- bg-opacity-500 shadow-[4px_3px_0_#000] group-hover:bg-lime-400 transition">
+          <img src="images/send-icon.png" class="w-4  ">
+        </div>
+      </div>
+    </div>
+    <div class="w-12/13 aspect-square bg-[url('./images/work-2.png')] bg-no-repeat bg-cover bg-center rounded-lg relative cursor-pointer group">
+      <div class="w-3/4 bg-gray-200 absolute rounded-md bottom-5  -translate-x-1/2 left-1/2 py-3 px-5 flex items-center justify-between duration-500 group-hover:bottom-7">
+        <div class="">
+          <h2 class="font-semibold text-xs md:text-sm">Frontend project</h2>
+          <p class="text-xs md:text-sm text-gray-700">Web Design</p>
+        </div>
+        <div class="p-2 aspect-square border border-black rounded-full ml-2 shadow-2xl shadow- bg-opacity-500 shadow-[4px_3px_0_#000] group-hover:bg-lime-400 transition">
+          <img src="images/send-icon.png" class="w-4  ">
+        </div>
+      </div>
+    </div>
+    <div class="w-12/13 aspect-square bg-[url('./images/work-3.png')] bg-no-repeat bg-cover bg-center rounded-lg relative cursor-pointer group">
+      <div class="w-3/4 bg-gray-200 absolute rounded-md bottom-5  -translate-x-1/2 left-1/2 py-3 px-5 flex items-center justify-between duration-500 group-hover:bottom-7">
+        <div class="">
+          <h2 class="font-semibold text-xs md:text-sm">Frontend project</h2>
+          <p class="text-xs md:text-sm text-gray-700">Web Design</p>
+        </div>
+        <div class="p-2 aspect-square border border-black rounded-full ml-2 shadow-2xl shadow- bg-opacity-500 shadow-[4px_3px_0_#000] group-hover:bg-lime-400 transition">
+          <img src="images/send-icon.png" class="w-4  ">
+        </div>
+      </div>
+    </div>
+    <div class="w-12/13 aspect-square bg-[url('./images/work-4.png')] bg-no-repeat bg-cover bg-center rounded-lg relative cursor-pointer group">
+      <div class="w-3/4 bg-gray-200 absolute rounded-md bottom-5  -translate-x-1/2 left-1/2 py-3 px-5 flex items-center justify-between duration-500 group-hover:bottom-7">
+        <div class="">
+          <h2 class="font-semibold text-xs md:text-sm">Frontend project</h2>
+          <p class="text-xs md:text-sm text-gray-700">Web Design</p>
+        </div>
+        <div class="p-2 aspect-square border border-black rounded-full ml-2 shadow-2xl shadow- bg-opacity-500 shadow-[4px_3px_0_#000] group-hover:bg-lime-400 transition">
+          <img src="images/send-icon.png" class="w-4  ">
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<br>
+<!-- My Contatct -->
+
+<div class="w-screen mt-0 md:mt-24 mb-24" id="contact">
+
+<div  class=" flex flex-col gap-2 items-center">
+  <p   class="text-md">Contact With Me</p>
+  <h2 class="text-3xl font-bold">Get in Touch</h2>
+  <p class=" w-2/3  text-md md:text-sm md:w-1/3 text-start   md:text-center font- mt-3 ">I'd love to hear from you if you have any questions, comments or feedback , please use the form below</p>
+</div>
+<div class="hidden md:block">
+<div class="h-94 w-2/4  p-5 aspect-square mx-auto bg-blue-300 hover:-translate-y-1 hover:duration-500 hover:shadow-lg hover:shadow-[4px_3px_0_#000] rounded-xl mt-5">
+<div class="w-2xl mx-auto flex  fles-row justify-center gap-12  mt-8  ">
+  <input placeholder="Enter Your Name" type="text" class="pr-15 pl-2 py-2.5 h-2/3   bg-white bg-opacity-50 rounded-md hover:bg-gray-200 outline-none text-sm">
+  <input placeholder="Enter Your Email" type="email" class="pr-15 pl-2 py-2.5 h-2/3   bg-white bg-opacity-50 rounded-md hover:bg-gray-200 outline-none text-sm">
+</div >
+  <div class="flex justify-center ">
+    <textarea rows="6" placeholder="Enter Your Message" class=" w-lg p-4   mt-6 border bg-white bg-opacity-50 border-gray-300  text-sm rounded-md hover:bg-gray-200 outline-none"></textarea>
+  </div>
+  <button class="bg-black text-white flex flex-row gap-1 mx-auto mt-4 px-3 py-2 rounded-full mt-8">Submit<img src="images/right-arrow-white.png" class="h-3 mt-2 "></button>
+</div>
+
+</div>
+<div class="block md:hidden">
+<div class="w-10/12 p-5 aspect-square mx-auto bg-blue-300 hover:-translate-y-1 duration-500 shadow-lg shadow-[4px_3px_0_#000] rounded-xl mt-5 ">
+  <div class="grid grid-cols-1 gap-3 mt-6">
+    <input placeholder="Enter Your Name" type="text" class="w-9/12   mx-auto px-2 py-2 rounded-xl border border-gray-500 bg-white bg-opacity-50 rounded-md hover:bg-gray-200 outline-none text-sm ">
+    <input placeholder="Enter Your email " type="text" class="w-9/12   mx-auto px-2 py-2 rounded-xl border border-gray-500 bg-white bg-opacity-50 rounded-md hover:bg-gray-200 outline-none text-sm ">
+    
+  </div>
+  <div class="text-center">
+  <textarea rows="6" placeholder="Enter Your Message" class=" w-10/12 p-4   mt-6 border bg-white bg-opacity-50 border-gray-300  text-sm rounded-md hover:bg-gray-200 outline-none"></textarea>
+   <button class="bg-black text-white flex flex-row gap-1 mx-auto mt-4 px-3 py-2 rounded-full mt-8">Submit<img src="images/right-arrow-white.png" class="h-3 mt-2 "></button>
+</div>
+</div>
+</div>
+<div class="mt-12">
+    <img src="images/vasslogo.jpg" class="w-24 md:w-28 rounded-full mx-auto ">
+    <p class="flex gap-2 font-serif justify-center"><img src="images/mail_icon.png" class="h-3  mt-1.5">manivassvk@gmail.com</p>
+  </div>
+  <div class="mt-7 border-t border-gray-500 w-10/12 mx-auto ">
+    <div class="flex flex-row gap-2 mt-5 ">
+      <div class="hidden md:block w-1/2  text-md font-sans-serif">Ⓒ 2025 Manivass.All rights reserved</div>
+      <div class="block md:hidden w-1/2 -translate-y-1 "><p class="text-sm font -serif">ⒸAll rights reserved</p></div>
+      <div class="w-1/2  hidden md:block">
+        <ul class=" flex flex-row  gap-10  justify-center">
+          <li class="font-sans-serif text-md hover:font-semibold cursor-pointer"><a>Instagram</a></li>
+          <li class="font-sans-serif text-md hover:font-semibold cursor-pointer"><a>Github</a></li>
+          <li class="font-sans-serif text-md hover:font-semibold cursor-pointer"><a>LinkedIn</a></li>
+          <li class="font-sans-serif text-md hover:font-semibold cursor-pointer"><a>Twitter</a></li>
+        </ul>
+      </div>
+      <div class="block md:hidden w-1/2 ">
+        <ul class="flex flex-row gap-2">
+          <li><a><img src="images/linkedin-icon-transparent-background-30.png" class="w-5"></a></li>
+          <li><a><img src="images/Github-Logo-Transparent-Background-PNG.png" class="w-9"></a></li>
+          <li class=" mb-2 p-2 "><a ><img src="images/74310-instagram-icons-media-computer-social-logo.png" class="w-13 -translate-y-3 -translate-x-5"></a></li>
+          <li><a><img src="images/twitter-x-logo-png-9.png" class="w-5 -translate-x-8"></a></li>
+        </ul>
+      </div>
+    </div>
+    
+
+  </div>
+</div>
+
+
+  <style>
+  .Rotate {
+  animation: spin 5s linear infinite; /* 10s = speed, increase/decrease */
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+
+
+  </style>
+
+    <script src="script.js" defer></script>
+
+    
+  </body>
+</html>

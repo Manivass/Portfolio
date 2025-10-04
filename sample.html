@@ -1,0 +1,129 @@
+<!-- 1) getElementById()
+
+<!DOCTYPE html>
+<html>
+    <body>
+        <div>
+            <p id="Message">Javascript</p>
+            <p id="Message">Java</p>
+        </div>
+    </body>
+    <script>
+        let msg = document.getElementById("Message");
+        console.log(msg);
+    </script>
+</html> -->
+
+<!-- 2) Get getElementById() - it gives a node of list -->
+
+<!-- <!DOCTYPE html>
+<html>
+    <body>
+        <div>
+            <input type="radio" name="lang" value="js">
+            <input type="radio" name="lang" value="python">
+        </div>
+    </body>
+    <script>
+        let msg = document.getElementsByName("lang");
+        console.log(msg);
+    </script>
+</html> -->
+
+<!-- 3) getElementByTagname() - > it accepts a tag name and returns the value of object , class kuda theva illa tagname kuduthale pothum -->
+
+
+<!-- <!DOCTYPE html>
+<html>
+    <div>
+        <h1 class="msg">Hello</h1>
+        <h1 class="msg">Bye</h1>
+        <h1 class="msg">Good</h1>
+        <h1 class="msg">dfcfdv</h1>
+        <h1 class="msg">Sad</h1>
+    </div>
+    <script>
+        let btn = document.getElementsByClassName("h1");
+        console.log(btn);
+    </script>
+</html> -->
+
+<!-- 4) getElementsByClassName() - it represents an array like nodes -->
+
+
+<!-- <!DOCTYPE html>
+<html>
+    <div>
+        <h1 class="msg">First</h1>
+        <h1 class="msg">Second</h1>
+        <h1 class="msg">Third</h1>
+        <h1 class="msg">Fourth</h1>
+       
+    </div>
+    <script>
+        let btn = bhn.getElementsByClassName("msg");
+        console.log(btn);
+    </script>
+</html> -->
+
+<!-- <!DOCTYPE html>
+<html>
+    <div>
+        <h1 class="msg">First</h1>
+        <div id="container">
+            <h1 class="msg">Second</h1>
+            <h1 class="msg">Third</h1>
+            <h1 class="msg">Fourth</h1>
+        </div>
+    </div>
+    <script>
+        let bhn = document.getElementById("container");
+        let btn = bhn.getElementsByClassName("msg");
+        console.log(btn);
+    </script>
+</html> -->
+
+<!-- querySelector() and querySelectorAll() -->
+
+
+<!-- <!DOCTYPE html>
+<html>
+    <h1 class="msg">Welcome</h1>
+    <div>
+        <h1 class="msg">Second</h1>
+        <h1 class="msg">Third</h1>
+    </div>
+    <script>
+        let bha = document.querySelector(".msg");
+        let bhb = document.querySelectorAll(".msg");
+        let bhc = document.querySelectorAll("h1");
+        let bhd = document.querySelectorAll("div h1");
+        let bhe = document.querySelectorAll("div , h1 ");
+        console.log(bha);
+        console.log(bhb);
+        console.log(bhc);
+        console.log(bhd);
+        console.log(bhe);
+    </script>
+</html> -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
